@@ -178,3 +178,21 @@
 	- 在Android 低版本(API-17 到 API-20)上，没有这个限制。所以只有在API21以上的设备，才会有拓展MTU这个需求。
 	- 该方法的参数mtu，最小设置为23，最大设置为512。
 	- 并不是每台设备都支持拓展MTU，需要通讯双方都支持才行，也就是说，需要设备硬件也支持拓展MTU该方法才会起效果。调用该方法后，可以通过onMtuChanged(int mtu)查看最终设置完后，设备的最大传输单元被拓展到多少。如果设备不支持，可能无论设置多少，最终的mtu还是23。
+
+- #### （方法说明）断开某个设备
+
+	`void disconnect(BleDevice bleDevice)`
+
+        BleManager.getInstance().disconnect(bleDevice);
+
+- #### （方法说明）断开所有设备
+
+	`void disconnectAllDevice()`
+
+        BleManager.getInstance().disconnectAllDevice();
+
+- #### （方法说明）退出使用，清理资源
+
+	`void destroy()`
+
+        BleManager.getInstance().destroy();
