@@ -1,6 +1,7 @@
-### [首页](https://github.com/Jasonchenlijian/FastBle/wiki/Home)
-- [功能简介](https://github.com/Jasonchenlijian/FastBle/wiki/初始化#功能简介)
-- [联系方式](https://github.com/Jasonchenlijian/FastBle/wiki/初始化#联系方式)
+### [首页](https://github.com/Jasonchenlijian/FastBle/wiki/首页)
+- [功能简介](https://github.com/Jasonchenlijian/FastBle/wiki/首页#功能简介)
+- [联系方式](https://github.com/Jasonchenlijian/FastBle/wiki/首页#联系方式)
+- [Q&A](https://github.com/Jasonchenlijian/FastBle/wiki/首页#Q&A)
 
 ### [初始化](https://github.com/Jasonchenlijian/FastBle/wiki/初始化)
 - [初始化](https://github.com/Jasonchenlijian/FastBle/wiki/初始化#初始化)
@@ -40,4 +41,4 @@
 ### [工具类](https://github.com/Jasonchenlijian/FastBle/工具类)
 - [HexUtil](https://github.com/Jasonchenlijian/FastBle/wiki/初始化#HexUtil)
 
-### [版本更新日志](https://github.com/Jasonchenlijian/FastBle/版本更新日志)
+### [版本更新日志](https://github.com/Jasonchenlijian/FastBle/wiki/版本更新日志)
