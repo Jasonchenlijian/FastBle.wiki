@@ -1,4 +1,4 @@
-- #### （方法说明）订阅通知notify
+- #### 订阅通知notify
 	`void notify(BleDevice bleDevice,
                        String uuid_service,
                        String uuid_notify,
@@ -26,7 +26,7 @@
                 });
 	
 
-- #### （方法说明）取消订阅通知notify，并移除数据接收的回调监听
+- #### 取消订阅通知notify，并移除数据接收的回调监听
 
 	`boolean stopNotify(BleDevice bleDevice,
                               String uuid_service,
@@ -34,7 +34,7 @@
 
 		BleManager.getInstance().stopNotify(uuid_service, uuid_characteristic_notify);
 
-- #### （方法说明）订阅通知indicate
+- #### 订阅通知indicate
 
 	`void indicate(BleDevice bleDevice,
                          String uuid_service,
@@ -63,7 +63,7 @@
                 });
 
 
-- #### （方法说明）取消订阅通知indicate，并移除数据接收的回调监听
+- #### 取消订阅通知indicate，并移除数据接收的回调监听
 
     `boolean stopIndicate(BleDevice bleDevice,
                                 String uuid_service,
@@ -71,7 +71,7 @@
     
 		BleManager.getInstance().stopIndicate(uuid_service, uuid_characteristic_indicate);
 
-- #### （方法说明）写
+- #### 写
 
 	`void write(BleDevice bleDevice,
                       String uuid_service,
@@ -106,7 +106,7 @@
 	- 在没有扩大MTU及扩大MTU无效的情况下，当遇到超过20字节的长数据需要发送的时候，需要进行分包。参数`boolean split`表示是否使用分包发送；无`boolean split`参数的`write`方法默认对超过20字节的数据进行分包发送。
 	- 关于`onWriteSuccess`回调方法: `current`表示当前发送第几包数据，`total`表示本次总共多少包数据，`justWrite`表示刚刚发送成功的数据包。
 
-- #### （方法说明）读
+- #### 读
 
 	`void read(BleDevice bleDevice,
                      String uuid_service,
@@ -130,7 +130,7 @@
                 });
 
 
-- #### （方法说明）获取设备的信号强度Rssi
+- #### 获取设备的信号强度Rssi
 
 	`void readRssi(BleDevice bleDevice, BleRssiCallback callback)`
 
@@ -153,7 +153,7 @@
 	- 获取设备的信号强度，需要在设备连接之后进行。
 	- 某些设备可能无法读取Rssi，不会回调onRssiSuccess(),而会因为超时而回调onRssiFailure()。
 
-- #### （方法说明）设置最大传输单元MTU
+- #### 设置最大传输单元MTU
 
 	`void setMtu(BleDevice bleDevice,
                        int mtu,
@@ -179,19 +179,19 @@
 	- 该方法的参数mtu，最小设置为23，最大设置为512。
 	- 并不是每台设备都支持拓展MTU，需要通讯双方都支持才行，也就是说，需要设备硬件也支持拓展MTU该方法才会起效果。调用该方法后，可以通过onMtuChanged(int mtu)查看最终设置完后，设备的最大传输单元被拓展到多少。如果设备不支持，可能无论设置多少，最终的mtu还是23。
 
-- #### （方法说明）断开某个设备
+- #### 断开某个设备
 
 	`void disconnect(BleDevice bleDevice)`
 
         BleManager.getInstance().disconnect(bleDevice);
 
-- #### （方法说明）断开所有设备
+- #### 断开所有设备
 
 	`void disconnectAllDevice()`
 
         BleManager.getInstance().disconnectAllDevice();
 
-- #### （方法说明）退出使用，清理资源
+- #### 退出使用，清理资源
 
 	`void destroy()`
 
