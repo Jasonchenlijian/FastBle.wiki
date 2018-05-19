@@ -1,7 +1,7 @@
-### [首页](https://github.com/Jasonchenlijian/FastBle/wiki/首页)
-- [功能简介](https://github.com/Jasonchenlijian/FastBle/wiki/首页#功能简介)
-- [联系方式](https://github.com/Jasonchenlijian/FastBle/wiki/首页#联系方式)
-- [Q&A](https://github.com/Jasonchenlijian/FastBle/wiki/首页#Q&A)
+### [Home](https://github.com/Jasonchenlijian/FastBle/wiki/Home)
+- [功能简介](https://github.com/Jasonchenlijian/FastBle/wiki/Home#功能简介)
+- [联系方式](https://github.com/Jasonchenlijian/FastBle/wiki/Home#联系方式)
+- [Q&A](https://github.com/Jasonchenlijian/FastBle/wiki/Home#Q&A)
 
 ### [初始化](https://github.com/Jasonchenlijian/FastBle/wiki/初始化)
 - [初始化](https://github.com/Jasonchenlijian/FastBle/wiki/初始化#初始化)
