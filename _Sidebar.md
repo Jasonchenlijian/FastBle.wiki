@@ -1,10 +1,12 @@
 ### [首页](https://github.com/Jasonchenlijian/FastBle/wiki/Home)
+- [功能简介](https://github.com/Jasonchenlijian/FastBle/wiki/初始化#功能简介)
+- [联系方式](https://github.com/Jasonchenlijian/FastBle/wiki/初始化#联系方式)
 
 ### [初始化](https://github.com/Jasonchenlijian/FastBle/wiki/初始化)
 - [初始化](https://github.com/Jasonchenlijian/FastBle/wiki/初始化#初始化)
 - [全局配置](https://github.com/Jasonchenlijian/FastBle/wiki/初始化#全局配置)
 
-### [扫默及连接](https://github.com/Jasonchenlijian/FastBle/wiki/扫描及连接)
+### [扫描及连接](https://github.com/Jasonchenlijian/FastBle/wiki/扫描及连接)
 - [配置扫描规则](https://github.com/Jasonchenlijian/FastBle/wiki/扫描及连接#配置扫描规则)
 - [扫描](https://github.com/Jasonchenlijian/FastBle/wiki/扫描及连接#扫描)
 - [通过设备对象连接](https://github.com/Jasonchenlijian/FastBle/wiki/扫描及连接#通过设备对象连接)
@@ -37,3 +39,5 @@
 
 ### [工具类](https://github.com/Jasonchenlijian/FastBle/工具类)
 - [HexUtil](https://github.com/Jasonchenlijian/FastBle/wiki/初始化#HexUtil)
+
+### [版本更新日志](https://github.com/Jasonchenlijian/FastBle/版本更新日志)
