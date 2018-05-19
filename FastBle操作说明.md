@@ -1,4 +1,4 @@
-- #### 订阅通知notify
+#### 订阅通知notify
 	`void notify(BleDevice bleDevice,
                        String uuid_service,
                        String uuid_notify,
@@ -26,7 +26,7 @@
                 });
 	
 
-- #### 取消订阅通知notify，并移除数据接收的回调监听
+#### 取消订阅通知notify，并移除数据接收的回调监听
 
 	`boolean stopNotify(BleDevice bleDevice,
                               String uuid_service,
@@ -34,7 +34,7 @@
 
 		BleManager.getInstance().stopNotify(uuid_service, uuid_characteristic_notify);
 
-- #### 订阅通知indicate
+#### 订阅通知indicate
 
 	`void indicate(BleDevice bleDevice,
                          String uuid_service,
@@ -63,7 +63,7 @@
                 });
 
 
-- #### 取消订阅通知indicate，并移除数据接收的回调监听
+#### 取消订阅通知indicate，并移除数据接收的回调监听
 
     `boolean stopIndicate(BleDevice bleDevice,
                                 String uuid_service,
@@ -71,7 +71,7 @@
     
 		BleManager.getInstance().stopIndicate(uuid_service, uuid_characteristic_indicate);
 
-- #### 写
+#### 写
 
 	`void write(BleDevice bleDevice,
                       String uuid_service,
@@ -106,7 +106,7 @@
 	- 在没有扩大MTU及扩大MTU无效的情况下，当遇到超过20字节的长数据需要发送的时候，需要进行分包。参数`boolean split`表示是否使用分包发送；无`boolean split`参数的`write`方法默认对超过20字节的数据进行分包发送。
 	- 关于`onWriteSuccess`回调方法: `current`表示当前发送第几包数据，`total`表示本次总共多少包数据，`justWrite`表示刚刚发送成功的数据包。
 
-- #### 读
+#### 读
 
 	`void read(BleDevice bleDevice,
                      String uuid_service,

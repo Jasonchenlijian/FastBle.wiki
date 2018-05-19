@@ -1,4 +1,4 @@
-- #### （类说明）BleDevice
+#### BleDevice
 
     BLE设备对象，作为本框架中的扫描、连接、操作的最小单元对象。
 
@@ -10,7 +10,7 @@
 
     `int getRssi()` 初始信号强度
 
-- #### （方法说明）自行构建BleDevice对象
+#### 自行构建BleDevice
 
 	`BleDevice convertBleDevice(BluetoothDevice bluetoothDevice)`通过BluetoothDevice对象构建
 
@@ -22,25 +22,25 @@
 	- 构建完成的BleDevice对象依然是未连接状态，如需操作，先进行连接。
 
 
-- #### （方法说明）获取所有已连接设备
+#### 获取所有已连接设备
 
 	`List<BleDevice> getAllConnectedDevice()`
 
         BleManager.getInstance().getAllConnectedDevice();
 
-- #### （方法说明）获取某个已连接设备的BluetoothGatt
+#### 获取某个已连接设备的BluetoothGatt
 
 	`BluetoothGatt getBluetoothGatt(BleDevice bleDevice)`
 
-- #### （方法说明）获取某个已连接设备的所有Service
+#### 获取某个已连接设备的所有Service
 
 	`List<BluetoothGattService> getBluetoothGattServices(BleDevice bleDevice)`
 
-- #### （方法说明）获取某个Service的所有Characteristic
+#### 获取某个Service的所有Characteristic
 
 	`List<BluetoothGattCharacteristic> getBluetoothGattCharacteristics(BluetoothGattService service)`
 		
-- #### （方法说明）判断某个设备是否已连接
+#### 判断某个设备是否已连接
 
 	`boolean isConnected(BleDevice bleDevice)`
 
@@ -50,7 +50,7 @@
 
 		BleManager.getInstance().isConnected(mac);
 
-- #### （方法说明）判断某个设备的当前连接状态
+#### 判断某个设备的当前连接状态
 
 	`int getConnectState(BleDevice bleDevice)`
 
