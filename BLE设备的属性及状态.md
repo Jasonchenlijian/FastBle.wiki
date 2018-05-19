@@ -1,3 +1,15 @@
+- #### （类说明）BleDevice
+
+    BLE设备对象，作为本框架中的扫描、连接、操作的最小单元对象。
+
+    `String getName()` 蓝牙广播名
+
+    `String getMac()` 蓝牙Mac地址
+
+    `byte[] getScanRecord()` 广播数据
+
+    `int getRssi()` 初始信号强度
+
 - #### （方法说明）自行构建BleDevice对象
 
 	`BleDevice convertBleDevice(BluetoothDevice bluetoothDevice)`通过BluetoothDevice对象构建
