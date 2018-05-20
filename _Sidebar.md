@@ -1,4 +1,4 @@
-### [Home](https://github.com/Jasonchenlijian/FastBle/wiki/Home)
+### [首页](https://github.com/Jasonchenlijian/FastBle/wiki/Home)
 - [功能简介](https://github.com/Jasonchenlijian/FastBle/wiki/Home#功能简介)
 - [联系方式](https://github.com/Jasonchenlijian/FastBle/wiki/Home#联系方式)
 - [Q&A](https://github.com/Jasonchenlijian/FastBle/wiki/Home#Q&A)
