@@ -39,6 +39,6 @@
 - [判断某个设备的当前连接状态](https://github.com/Jasonchenlijian/FastBle/wiki/BLE设备的属性及状态#判断某个设备的当前连接状态)
 
 ### [工具类](https://github.com/Jasonchenlijian/FastBle/工具类)
-- [HexUtil](https://github.com/Jasonchenlijian/FastBle/wiki/初始化#HexUtil)
+- [HexUtil](https://github.com/Jasonchenlijian/FastBle/wiki/工具类#HexUtil)
 
-### [版本更新日志](https://github.com/Jasonchenlijian/FastBle/wiki/版本更新日志)
+### [版本更新日志](https://github.com/Jasonchenlijian/FastBle/wiki/UpdateLog)
