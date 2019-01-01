@@ -3,6 +3,12 @@
                        String uuid_service,
                        String uuid_notify,
                        BleNotifyCallback callback)`
+	`void notify(BleDevice bleDevice,
+                       String uuid_service,
+                       String uuid_notify,
+                       boolean useCharacteristicDescriptor,
+                       BleNotifyCallback callback)`
+
                         
         BleManager.getInstance().notify(
                 bleDevice,
@@ -31,6 +37,10 @@
 	`boolean stopNotify(BleDevice bleDevice,
                               String uuid_service,
                               String uuid_notify)`
+	`boolean stopNotify(BleDevice bleDevice,
+                              String uuid_service,
+                              String uuid_notify,
+                              boolean useCharacteristicDescriptor)`
 
 		BleManager.getInstance().stopNotify(uuid_service, uuid_characteristic_notify);
 
@@ -39,6 +49,11 @@
 	`void indicate(BleDevice bleDevice,
                          String uuid_service,
                          String uuid_indicate,
+                         BleIndicateCallback callback)`
+	`void indicate(BleDevice bleDevice,
+                         String uuid_service,
+                         String uuid_indicate,
+                         boolean useCharacteristicDescriptor,
                          BleIndicateCallback callback)`
 
         BleManager.getInstance().indicate(
@@ -68,6 +83,10 @@
     `boolean stopIndicate(BleDevice bleDevice,
                                 String uuid_service,
                                 String uuid_indicate)`
+	`boolean stopIndicate(BleDevice bleDevice,
+                                String uuid_service,
+                                String uuid_indicate,
+                                boolean useCharacteristicDescriptor)`
     
 		BleManager.getInstance().stopIndicate(uuid_service, uuid_characteristic_indicate);
 
@@ -83,6 +102,14 @@
                       String uuid_write,
                       byte[] data,
                       boolean split,
+                      BleWriteCallback callback)`
+	`void write(BleDevice bleDevice,
+                      String uuid_service,
+                      String uuid_write,
+                      byte[] data,
+                      boolean split,
+                      boolean sendNextWhenLastSuccess,
+                      long intervalBetweenTwoPackage,
                       BleWriteCallback callback)`
 
         BleManager.getInstance().write(
@@ -105,6 +132,8 @@
 	Tips:
 	- 在没有扩大MTU及扩大MTU无效的情况下，当遇到超过20字节的长数据需要发送的时候，需要进行分包。参数`boolean split`表示是否使用分包发送；无`boolean split`参数的`write`方法默认对超过20字节的数据进行分包发送。
 	- 关于`onWriteSuccess`回调方法: `current`表示当前发送第几包数据，`total`表示本次总共多少包数据，`justWrite`表示刚刚发送成功的数据包。
+	- 对于分包发送的辅助策略，可以选择发送上一包数据成功之后发送下一包，或直接发送下一包，参数`sendNextWhenLastSuccess`表示是否待收到`onWriteSuccess`之后再进行下一包的发送。默认true。
+	- 参数`intervalBetweenTwoPackage`表示延时多长时间发送下一包，单位ms，默认0。
 
 #### 读
 
@@ -178,6 +207,13 @@
 	- 在Android 低版本(API-17 到 API-20)上，没有这个限制。所以只有在API21以上的设备，才会有拓展MTU这个需求。
 	- 该方法的参数mtu，最小设置为23，最大设置为512。
 	- 并不是每台设备都支持拓展MTU，需要通讯双方都支持才行，也就是说，需要设备硬件也支持拓展MTU该方法才会起效果。调用该方法后，可以通过onMtuChanged(int mtu)查看最终设置完后，设备的最大传输单元被拓展到多少。如果设备不支持，可能无论设置多少，最终的mtu还是23。
+
+- #### requestConnectionPriority
+
+	`boolean requestConnectionPriority(BleDevice bleDevice,int connectionPriority)`
+
+	Tips:
+	- 设置连接的优先级，一般用于高速传输大量数据的时候可以进行设置。 Must be one of{@link BluetoothGatt#CONNECTION_PRIORITY_BALANCED}, {@link BluetoothGatt#CONNECTION_PRIORITY_HIGH} or {@link BluetoothGatt#CONNECTION_PRIORITY_LOW_POWER}.
 
 - #### 断开某个设备
 
